@@ -49,6 +49,7 @@ ocr_vl/*
 !ocr_vl/config.example.env
 !ocr_vl/scripts/
 !ocr_vl/docs/
+!ocr_vl/docs/*.md
 !ocr_vl/tests/
 !ocr_vl/datos/
 ocr_vl/datos/*
