@@ -31,9 +31,30 @@ runner/*
 !runner/crontab.datahub
 
 # ── Documentación ────────────────────────────────────────────────────────
+!LICENSE
+!.gitattributes
 !docs/
 docs/*
 !docs/*.md
+!docs/img/
+docs/img/*
+!docs/img/*.jpg
+
+# ── OCR versión 2 (ocr_vl/): código, documentación, pruebas y las dos muestras ──
+# Solo la lista de rutas de cada muestra; inventario, salidas y logs quedan fuera.
+!ocr_vl/
+ocr_vl/*
+!ocr_vl/README.md
+!ocr_vl/EMPEZAR.md
+!ocr_vl/config.example.env
+!ocr_vl/scripts/
+!ocr_vl/docs/
+!ocr_vl/docs/*.md
+!ocr_vl/tests/
+!ocr_vl/datos/
+ocr_vl/datos/*
+!ocr_vl/datos/muestra.csv
+!ocr_vl/datos/muestra_2.csv
 
 # ── Excepciones a las excepciones: registros y salidas de corrida ────────
 *.log
