@@ -256,10 +256,6 @@ archive and the GPU server.
   news corpus merged in version 1 and the article-labelled page dataset that the next
   stage starts from.
 
-Code and documentation were written with the help of an AI coding assistant (Anthropic's
-Claude), under the author's direction; problem framing, design decisions and evaluation
-protocol are the author's.
-
 Code released under the [MIT License](LICENSE). The newspapers' content belongs to their
 publishers and is not included.
 
